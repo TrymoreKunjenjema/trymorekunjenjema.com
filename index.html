@@ -41,7 +41,7 @@ nav{display:flex;gap:24px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .hero h1{font-size:clamp(36px,5.1vw,60px);font-weight:800}
 .hero .role{font-size:clamp(19px,2.1vw,24px);font-weight:600;margin:18px 0 14px;line-height:1.35}
 .hero .pic{position:relative;min-height:min(78vh,680px);margin-right:calc(-1*max(clamp(18px,4vw,44px),(100vw - 1240px)/2 + 44px))}
-.hero .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 8%}
+.hero .pic img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:58% 35%}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:700;text-decoration:none;background:#fff;color:#0a1c3d;border:2px solid #fff}
 .btn.o{background:none;color:#fff}.btn:hover{background:#c9d9f2;border-color:#c9d9f2;color:#0a1c3d}
@@ -59,7 +59,7 @@ nav{display:flex;gap:24px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 <p class="role">Mechanical engineer, founder of Vulca Technologies and Firststep Consultancy</p>
 <p>I design machines, test them in simulation, then build them. My work runs from thermal and structural analysis to welded steel, and now to a company that turns scrap tyres into paving bricks.</p>
 <div class="btns"><a class="btn" href="#projects">See my projects</a><a class="btn o" href="#contact">Get in touch</a></div>
-</div><div class="pic"><img src="img/tracker.webp" alt="Blue steel dual-axis solar tracker with a tilted panel, two linear actuators and a control box, standing in a workshop"></div></div></section>
+</div><div class="pic"><img src="img/hero-lab.webp" alt="Trymore Kunjenjema setting up a materials testing machine in an engineering lab"></div></div></section>
 <div class="nums"><div class="w">
 <div><b>30%</b><span>more energy captured by my solar tracker than by a fixed panel</span></div>
 <div><b>±2°</b><span>sun-tracking accuracy, field-tested over 14 days</span></div>
@@ -68,15 +68,15 @@ nav{display:flex;gap:24px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 </div></div>
 
 <style>
-.about{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
-.about img{aspect-ratio:4/5;object-fit:cover;object-position:50% 62%}
+.about{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
+.about img{aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
 .about h2{margin-bottom:22px}
-@media(max-width:760px){.about{grid-template-columns:1fr}.about img{max-width:300px}}
+@media(max-width:760px){.about{grid-template-columns:1fr}.about img{max-width:none}}
 </style>
 <section id="about"><div class="w about">
-<img src="img/portrait.webp" alt="Portrait of Trymore Kunjenjema">
+<img src="img/portrait-lab.webp" alt="Trymore Kunjenjema working at a pipe network test bench in the fluid mechanics lab">
 <div><h2>An engineer who builds what he models</h2>
-<p>I am a mechanical engineer from Zimbabwe with a BSc from Ashesi University in Ghana, where I studied as a Mastercard Foundation Scholar. My training covers mechatronics, thermal and fluid systems, machine design and manufacturing.</p>
+<p>I am a Zimbabwean mechanical engineer. I graduated from Ashesi University in Ghana, where I studied as a Mastercard Foundation Scholar. My training covers mechatronics, thermal and fluid systems, machine design and manufacturing.</p>
 <p>I am now reading for an MSc in Engineering Management at the American University of Beirut – Mediterraneo in Paphos, Cyprus. I represent the graduate students there and sit on the University Research Board.</p>
 <p>Alongside my studies I lead Vulca Technologies, and I founded Firststep Consultancy, a not-for-profit that advises new founders, job seekers and students. Before that I won seed funding for a drone service that helps smallholder farmers in Zimbabwe monitor and spray their crops. All three came from the same habit: finding problems that others accept as normal, and working on them.</p>
 <p>I am a graduate member of the Zimbabwe Institution of Engineers and hold an Engineering Project Management (EPMP) certification.</p></div>
@@ -196,12 +196,19 @@ footer{padding-right:70px}footer{background:var(--blue);color:#c9d5ea;font-size:
 dialog{border:0;padding:0;background:#fff;max-width:min(1400px,96vw);max-height:94vh}dialog::backdrop{background:#060a1ae0}dialog img{max-height:84vh;object-fit:contain}dialog button{font:700 16px Archivo,Arial,sans-serif;width:100%;min-height:48px;border:0;background:#0a1c3d;color:#fff;cursor:pointer}
 </style>
 <style>
+.grad{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:center;margin:36px 0 64px}
+.grad h3{font-size:clamp(25px,3vw,36px);font-weight:800;margin-bottom:16px}.grad p{margin:0}.grad img{aspect-ratio:3/4;object-fit:cover}
+@media(max-width:860px){.grad{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:48px}.grad>div{grid-column:1/-1;margin-bottom:10px}}
 .edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,48px);margin-top:40px}
 .edu article{border-top:4px solid var(--blue);padding-top:20px}.edu time{font-weight:700;color:var(--hotink)}.edu h3{margin:8px 0 6px;font-size:23px}
 .edu .sch{color:var(--soft);margin-bottom:16px}.edu .gr{font-size:30px;font-weight:800;line-height:1.15;margin:0 0 14px;color:var(--blue)}.edu .gr span{display:block;font-size:15px;font-weight:400;color:var(--soft);line-height:1.5}.edu p:last-child{margin:0}
 @media(max-width:860px){.edu{grid-template-columns:1fr;gap:40px}}
 </style>
-<section id="education"><div class="w"><h2>Education</h2><div class="edu">
+<section id="education"><div class="w"><h2>Education</h2>
+<div class="grad"><div><h3>A Zimbabwean mechanical engineer, graduated from Ashesi University in Ghana</h3><p>I completed my BSc in Mechanical Engineering at Ashesi in 2026, as a Mastercard Foundation Scholar.</p></div>
+<button class="z"><img loading="lazy" src="img/graduation-gown.webp" alt="Trymore Kunjenjema in his graduation gown, cap and red kente stole"></button>
+<button class="z"><img loading="lazy" src="img/graduation-cap.webp" alt="Trymore Kunjenjema at Ashesi University, raising his graduation cap and wearing a red kente stole"></button></div>
+<div class="edu">
 <article><time>2026 to present</time><h3>MSc Engineering Management</h3><p class="sch">American University of Beirut – Mediterraneo, Paphos, Cyprus</p><p class="gr">3.56 of 4.0<span>GPA after the first term</span></p><p>I focus on the strategic management of technology in engineering organisations. I am also a graduate assistant, the graduate students' representative and a member of the University Research Board.</p></article>
 <article><time>2022 to 2026</time><h3>BSc Mechanical Engineering</h3><p class="sch">Ashesi University, Eastern Region, Ghana</p><p class="gr">3.49 of 4.0<span>Upper Second Class</span></p><p>I studied on a Mastercard Foundation Scholarship and took further classes in entrepreneurship and leadership. I also tutored other students and ran operations for the robotics club.</p></article>
 <article><time>2020 to 2021</time><h3>Cambridge AS and A Levels</h3><p class="sch">USAP Community School, Marondera, Zimbabwe</p><p class="gr">A*, A*, A<span>Mathematics, Physics, Chemistry</span></p><p>A two-year residential programme for high-achieving Zimbabwean students, built around research, critical thinking and service.</p></article>
@@ -226,13 +233,13 @@ dialog{border:0;padding:0;background:#fff;max-width:min(1400px,96vw);max-height:
 const $=i=>document.getElementById(i);
 // To add a project, copy one block below. im: [file, caption]; the first image is shown large.
 const P=[
-{t:'Chocolate factory layout',s:'January to May 2026. I laid out a full cocoa processing plant, from raw bean intake to packaging, and tested it as a working simulation before any wall was drawn for real.',
+{t:'Chocolate factory layout',s:'January to May 2026. I laid out a full cocoa processing plant, from raw bean intake to packaging, and tested it as a working simulation before any wall was drawn for real. I also spent a week at Niche Cocoa in Ghana, learning how their production line works.',
 r:['28% less material travel between stations','18% higher projected line throughput','15% better use of floor space','22% less handling time, with three manual transfer points removed'],
 d:['The line runs through cleaning, winnowing, roasting, refining, conching, tempering and moulding, then quality checks and packaging. Storage, control rooms and staff areas sit around it.','I modelled every machine with its own processing time, failures and queue. The statistics showed which stations spent too long in a failed state, so I changed storage, station placement and routing to keep downstream machines fed.'],
-k:'Tecnomatix Plant Simulation, Systematic Layout Planning, SolidWorks, MATLAB',im:[['factory','Plant model in Tecnomatix'],['factory-stats','Time each station spends working, waiting or failed']]},
+k:'Tecnomatix Plant Simulation, Systematic Layout Planning, SolidWorks, MATLAB',im:[['factory','Plant model in Tecnomatix'],['niche-cocoa','On the production floor at Niche Cocoa, Ghana'],['factory-stats','Time each station spends working, waiting or failed']]},
 {t:'Belt conveyor for gold mining',s:'I designed and built a belt conveyor for the Ghanaian mining sector, to carry mined gold ore to the processing plant.',
 r:['Modelled the conveyor in SolidWorks','Simulated the electrical system in Proteus','Took it from design to a built machine'],d:[],
-k:'SolidWorks, Proteus',im:[['photo-conveyor','Illustrative photo']]},
+k:'SolidWorks, Proteus',im:[['conveyor-build','Cutting steel in the workshop during the build'],['photo-conveyor','Illustrative photo']]},
 {t:'Electric vehicle battery cooling',s:'September to December 2025. I studied how the shape and material of a battery module affect how well it sheds heat.',
 r:['Simulation and hand calculation agreed within 1%','Cylindrical modules ran cooler, peaking at 309 K against 320 K for rectangular ones','Prismatic cells came out best on life-cycle environmental performance'],
 d:['I built a one-dimensional conduction model with uniform heat generation and convection at the surface, then compared it with 3D simulations.','Higher conductivity evened out temperatures and sped up cooling. Added insulation raised internal temperatures and slowed stabilisation. Thicker modules took longer to settle.'],
