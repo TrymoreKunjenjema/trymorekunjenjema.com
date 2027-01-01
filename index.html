@@ -92,12 +92,20 @@ nav{display:flex;gap:24px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .proj h4{margin:18px 0 4px;font-size:18px;font-weight:750}.proj h4+p{margin-bottom:0}
 /* pair: two stacked pictures that fill exactly the height of the text */
 .pair{align-items:stretch}.pair .im{display:flex;flex-direction:column;align-items:stretch;gap:14px}.pair figure{flex:1 1 0;display:flex;flex-direction:column;min-height:250px}.pair button.z{flex:1;position:relative}.pair .im img,.pair .im img.ph{position:absolute;inset:0;height:100%;max-height:none;aspect-ratio:auto;object-fit:cover}
+/* one, duo, robo: pictures fill exactly the height of the text beside them */
+.one,.duo,.robo{align-items:stretch}
+.one .im,.duo .im{display:flex;flex-direction:column;align-items:stretch;gap:14px}.one figure,.duo figure:last-child,.robo figure:first-child{flex:1 1 0;display:flex;flex-direction:column;min-height:280px}
+.one button.z,.duo figure:last-child button,.robo figure:first-child button{flex:1;position:relative;background:#fff}
+.one .im img.ph,.duo figure:last-child img,.robo figure:first-child img{position:absolute;inset:0;height:100%;max-height:none;aspect-ratio:auto;object-fit:cover}
+.duo figure:last-child img,.robo figure:first-child img{object-fit:contain}.robo figure:first-child button.z{background:linear-gradient(#c3c9d2 50%,#c3c9d2 50%)}.duo figure:first-child img{max-height:none}
+.robo .im{grid-template-columns:minmax(0,170fr) minmax(0,141fr);grid-template-rows:1fr auto;align-items:stretch}.robo .im .sm img{aspect-ratio:auto;max-height:none}
 /* trio: tall photo on the left, two pictures filling the same height on the right */
 .proj.trio{grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:stretch}.trio>div:last-child{display:flex;flex-direction:column;justify-content:space-between}.trio>div:last-child>*{margin-block:0}.trio h4{margin-bottom:-10px}.trio .im .sm img{aspect-ratio:auto}.trio .im{align-self:start;grid-template-columns:minmax(0,10fr) minmax(0,11fr);grid-template-rows:auto 1fr;align-items:stretch}.trio .im img{max-height:none}.trio figure:nth-child(1){grid-area:1/2;width:100%}.trio figure:nth-child(2){grid-area:1/1/3/2}.trio figure:nth-child(3){grid-area:2/2;display:flex;flex-direction:column}.trio figure:nth-child(3) button{flex:1;position:relative;min-height:150px;background:#fff}.trio figure:nth-child(3) img{position:absolute;inset:0;height:100%;object-fit:contain;aspect-ratio:auto}
 .proj ul{margin-bottom:1em}.proj li::marker{color:var(--hotink)}
 .tools{font-size:15px;color:var(--soft);margin:14px 0 0}
 details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;color:var(--link);padding:12px 0}
 #projects h2{margin-bottom:16px}#projects{padding-bottom:clamp(36px,5vw,56px)}#list article:first-child{border-top:0}
+@media(max-width:860px){.one figure,.duo figure:last-child,.robo figure:first-child{flex:none;min-height:0}.one button.z{flex:none;aspect-ratio:3/2}.duo figure:last-child button,.robo figure:first-child button{flex:none;aspect-ratio:6/5}}
 @media(max-width:860px){.pair figure{flex:none;min-height:0}.pair button.z{flex:none;aspect-ratio:16/9}}
 @media(min-width:1px){.proj.trio{grid-template-columns:1fr}.trio .im{grid-template-columns:minmax(0,10fr) minmax(0,18fr)}.trio>div:last-child{display:block;columns:2;column-gap:40px}.trio h3{column-span:all}.trio>div:last-child>*{margin-bottom:14px}.trio h4{margin-bottom:4px!important}.trio li,.trio details{break-inside:avoid}.trio h4{break-after:avoid}}
 @media(max-width:700px){.trio>div:last-child{columns:1}}
@@ -215,8 +223,8 @@ dialog{border:0;padding:0;background:#fff;max-width:min(1400px,96vw);max-height:
 <section id="education"><div class="w"><h2>Education</h2><div class="edu">
 <button class="z photo"><img loading="lazy" src="img/graduation-gown.webp" alt="Trymore Kunjenjema in his graduation gown, cap and red kente stole"></button>
 <div><p class="big">A Zimbabwean mechanical engineer, graduated from Ashesi University in Ghana</p>
-<article><time>2026 to present</time><h3>MSc Engineering Management</h3><p class="sch">American University of Beirut – Mediterraneo, Paphos, Cyprus</p><p><b>GPA 3.56 of 4.0 after the first term.</b> I focus on the strategic management of technology in engineering organisations. I am also a graduate assistant, the graduate students' representative and a member of the University Research Board.</p></article>
-<article><time>2022 to 2026</time><h3>BSc Mechanical Engineering</h3><p class="sch">Ashesi University, Eastern Region, Ghana</p><p><b>GPA 3.49 of 4.0, Upper Second Class.</b> I studied on a Mastercard Foundation Scholarship and took further classes in entrepreneurship and leadership. I also tutored other students and ran operations for the robotics club.</p></article>
+<article><time>2026 to present</time><h3>MSc Engineering Management</h3><p class="sch">American University of Beirut – Mediterraneo, Paphos, Cyprus</p><p><b>GPA 3.56 of 4.0.</b> I focus on the strategic management of technology in engineering organisations. I am also a graduate assistant, the graduate students' representative and a member of the University Research Board.</p></article>
+<article><time>2022 to 2026</time><h3>BSc Mechanical Engineering</h3><p class="sch">Ashesi University, Eastern Region, Ghana</p><p><b>GPA 3.49 of 4.0, Upper Second Class.</b> I studied Mechanical Engineering at Ashesi University under a prestigious Mastercard Foundation Scholarship. Through the liberal arts programme, I also took entrepreneurship and computing classes. Alongside my studies, I tutored other students and ran operations for the robotics club.</p></article>
 <article><time>2020 to 2021</time><h3>Cambridge AS and A Levels</h3><p class="sch">USAP Community School, Marondera, Zimbabwe</p><p><b>Mathematics A*, Physics A*, Chemistry A.</b> A two-year residential programme for high-achieving Zimbabwean students, built around research, critical thinking and service.</p></article>
 </div></div></div></section>
 <section id="skills" class="tint"><div class="w"><h2>Skills</h2><div class="sk">
@@ -251,22 +259,34 @@ x:[['Why a conveyor','Ore has to keep moving from the mine to the plant. A belt 
 ['Electrical design','I simulated the electrical system in Proteus, so the circuit could be checked on screen before it was wired.'],
 ['Workshop build','I then moved from the model to the workshop, cutting the steel parts and building the conveyor.']],d:[],
 k:'SolidWorks, Proteus, steel cutting and fabrication',im:[['conveyor-build','Cutting steel in the workshop during the build'],['photo-conveyor','Illustrative photo']]},
-{t:'Electric vehicle battery cooling',s:'September to December 2025. I studied how the shape and material of a battery module affect how well it sheds heat.',
-r:['Simulation and hand calculation agreed within 1%','Cylindrical modules ran cooler, peaking at 309 K against 320 K for rectangular ones','Prismatic cells came out best on life-cycle environmental performance'],
-d:['I built a one-dimensional conduction model with uniform heat generation and convection at the surface, then compared it with 3D simulations.','Higher conductivity evened out temperatures and sped up cooling. Added insulation raised internal temperatures and slowed stabilisation. Thicker modules took longer to settle.'],
+{t:'Electric vehicle battery cooling',c:'duo',s:'September to December 2025. I studied how the shape and material of a battery module affect how well it sheds heat.',
+r:['Simulation and hand calculation agreed within 1%','Cylindrical modules ran cooler, peaking at 309 K against 320 K for rectangular ones','Prismatic cells came out best on life-cycle environmental performance'],d:[],
+x:[['Method','I built a one-dimensional conduction model with uniform heat generation and convection at the surface, then compared it with 3D simulations.'],
+['What the study showed','Higher conductivity evened out temperatures and sped up cooling. Added insulation raised internal temperatures and slowed stabilisation. Thicker modules took longer to settle.'],
+['What I learned','I learned to model parametrically in CAD, changing one dimension or material at a time to see its effect, and to check a simulation against hand calculations before trusting it.']],
 k:'SolidWorks, Ansys Fluent, MATLAB/Simulink, Abaqus',im:[['battery-block','Temperature in a rectangular module'],['battery-cells','Temperature in a cylindrical module']]},
-{t:'Surgical assistant robot',s:'A robotic arm that hands instruments to a surgeon and takes them back. Its controller senses what the surgeon intends and softens or stiffens the arm to match.',
-r:['Recognises four intents: idle, hold, pull and push','Stayed stable through 63 seconds of repeated handovers','Every joint stayed within its limits, with hand forces up to about 6 N'],
-d:['I designed the 6-DOF arm and two-finger gripper in SolidWorks and simulated it in Simscape Multibody.','An adaptive admittance controller reads wrist force and velocity, then changes virtual mass and damping in real time. Damping steps between roughly 50, 25 and 10 N·s/m. A Lyapunov function stayed bounded and decayed after each handover.'],
-k:'SolidWorks, MATLAB/Simulink, Python',im:[['robot-arm','CAD model of the arm'],['robot-gripper','Two-finger gripper'],['robot-response','Controller response over 63 seconds']]},
-{t:'Self-driving electric car',s:'A mechatronics project in which I designed an electric car that drives itself, bringing mechanical, electrical and control design together in one machine.',
-r:[],d:[],k:'Mechatronics system design',im:[['photo-ecar','Illustrative photo']]},
+{t:'Surgical assistant robot',c:'robo',s:'A robotic arm that hands instruments to a surgeon and takes them back. Its controller senses what the surgeon intends and softens or stiffens the arm to match.',
+r:['Recognises four intents: idle, hold, pull and push','Stayed stable through 63 seconds of repeated handovers','Every joint stayed within its limits, with hand forces up to about 6 N'],d:[],
+x:[['Mechanical design','I designed the 6-DOF arm and two-finger gripper in SolidWorks, then simulated its motion in Simscape Multibody.'],
+['Control','An adaptive admittance controller reads wrist force and velocity, then changes virtual mass and damping in real time. Damping steps between roughly 50, 25 and 10 N·s/m. A Lyapunov function stayed bounded and decayed after each handover.'],
+['What I learned','I learned to carry a CAD assembly into a dynamic simulation, where the geometry and joints I had drawn decide how the robot moves and how well it can be controlled.']],
+k:'SolidWorks, MATLAB/Simulink, Python',im:[['robot-arm','CAD model of the arm'],['robot-gripper','Two-finger gripper'],['robot-response','Controller response']]},
+{t:'Self-driving electric car',c:'one',s:'A mechatronics project in which I designed an electric car that drives itself, bringing mechanical, electrical and control design together in one machine.',
+r:[],d:[],
+x:[['How it works','A self-driving car has to sense the road, decide what to do and then move. Sensors feed a controller, which commands the steering and the electric drive.'],
+['Mechanical layout','The chassis has to carry the motor, battery, wiring and electronics, keep the weight balanced and leave room for the steering to move.'],
+['What I learned','Computer-aided design let me plan where each part would fit before anything was made. I also learned that mechanical, electrical and control choices affect one another, so they have to be designed together.']],
+k:'CAD, mechatronics system design',im:[['photo-ecar','Illustrative photo']]},
 {t:'Horizontal-axis wind turbine',s:'The blade design and airflow simulation for a 660 W turbine, meant to reduce reliance on fuel-powered generators.',
 r:['Lift coefficient of 0.583 and drag coefficient of 0.049','Lift-to-drag ratio of about 12','Simulation results agreed closely with the analytical design'],
 d:['I set rotor diameter, blade length, hub height and wind speed by calculation, and chose a NACA 2424 blade profile.','The Ansys Fluent model used about 154,768 cells and the SST k-ω turbulence model. I read lift, drag, pressure and wake behaviour from the converged solution.'],
 k:'Ansys Fluent',im:[['photo-wind','Illustrative photo'],['airfoil-mesh','Mesh around the blade section'],['airfoil-flow','Air speed around the blade section']]},
-{t:'Excavator design',s:'A second-year mechanical design project. I designed an excavator and modelled it in SolidWorks.',
-r:[],d:[],k:'SolidWorks',im:[['photo-excavator','Illustrative photo']]},
+{t:'Excavator design',c:'one',s:'A second-year mechanical design project. I designed an excavator and modelled it in SolidWorks.',
+r:[],d:[],
+x:[['The design','An excavator works as a chain of linked parts: boom, arm and bucket, moved by hydraulic cylinders. Every pin joint has to line up so that it can reach, dig and lift without parts colliding.'],
+['What I learned in CAD','I learned to build a machine part by part: sketching and modelling each component, then joining them in an assembly to check fit and movement.'],
+['Designing for manufacture','The project also introduced me to computer-aided manufacturing (CAM). I learned to think about how each part would be made, which dimensions matter most, and how clear drawings carry a design to the workshop.']],
+k:'SolidWorks, CAD and CAM',im:[['photo-excavator','Illustrative photo']]},
 {t:'Mars rover',s:'A first-year team project to design and build a small rover. I was responsible for assembling and integrating the suspension.',
 r:['Built the suspension to cross uneven ground while carrying sensors','Worked with the electronics team to mount cameras and motor controls','Helped test the rover on simulated Martian surfaces'],d:[],
 k:'CAD, fabrication, system integration',im:[['rover-circuit','Circuit schematic']]}];
@@ -281,7 +301,7 @@ $('exp').innerHTML=row([
 ['Jan to Jul 2026','Research Assistant, Fluid Mechanics Lab','Ashesi University, Ghana'],
 ['Jan 2025 to Aug 2026','Robotics Club Operations Lead','Ashesi University, Ghana'],
 ['Jan 2024 to Aug 2026','Academic Tutor','Ashesi University, Ghana'],
-['May 2024 to Nov 2025','Mechanical Design Engineer Intern, Mercedes-Benz South Africa','East London, South Africa'],
+['May 2024 to Nov 2025','Mechanical Design Engineering Intern, Mercedes-Benz South Africa','East London, South Africa'],
 ['May to Sep 2025','Structural Engineering Intern, Nyirenda Engineering','Harare, Zimbabwe'],
 ['Jan to Apr 2025','Research Intern, Africa Career Networks','South Africa (remote)'],
 ['Jun 2023 to May 2024','Intern, Ashinaga Foundation','Wakiso, Uganda']]);
