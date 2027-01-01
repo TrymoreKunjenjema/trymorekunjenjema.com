@@ -190,7 +190,6 @@ details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}sum
 .sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:36px}.sk h3{font-size:21px;margin-bottom:12px}.sk ul{list-style:none;padding:0}.sk li{padding:8px 0;border-top:1px solid var(--line);margin:0;display:flex;justify-content:space-between;gap:12px}.sk li span{color:var(--soft)}
 @media(max-width:860px){.sk{grid-template-columns:1fr}}
 .con dl{margin:0;display:grid;gap:20px}.con dt{color:#c9d5ea;font-size:15px}.con dd{margin:0;font-size:clamp(17px,2vw,22px);font-weight:700;overflow-wrap:anywhere;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}.con a{color:#fff}
-.cp{font:600 15px Archivo,Arial,sans-serif;min-height:44px;padding:0 14px;background:none;color:#fff;border:1.5px solid #ffffff99;cursor:pointer}
 .ic{display:inline-flex;align-items:center;gap:12px;min-height:44px}.ic i{font-size:32px;width:34px;text-align:center}
 .wa{position:fixed;right:18px;bottom:18px;z-index:6;width:58px;height:58px;border-radius:50%;background:#128c4a;color:#fff;display:grid;place-items:center;font-size:32px;text-decoration:none;box-shadow:0 3px 12px #0a1c3d55}.wa:hover{background:#0e703b}
 footer{padding-right:70px}footer{background:var(--blue);color:#c9d5ea;font-size:15px;padding-bottom:36px}
@@ -215,8 +214,8 @@ dialog{border:0;padding:0;background:#fff;max-width:min(1400px,96vw);max-height:
 <h3 style="margin-top:32px">Languages</h3><ul><li>Shona <span>Native</span></li><li>English <span>Advanced</span></li><li>German <span>Beginner</span></li><li>French <span>Beginner</span></li></ul></div>
 </div></div></section>
 <section id="contact" class="blue con"><div class="w cols"><div><h2>Let's talk</h2><p class="lead">I am glad to hear about engineering roles, research collaboration, and partnerships with Vulca or Firststep. References are available on request.</p></div>
-<dl><div><dt>Email</dt><dd><a href="mailto:trymore.kunjenjema@aubmed.ac.cy">trymore.kunjenjema@aubmed.ac.cy</a><button class="cp" data-c="trymore.kunjenjema@aubmed.ac.cy">Copy</button></dd></div>
-<div><dt>Email for Vulca Technologies</dt><dd><a href="mailto:trymore.k@vulcatechnologies.com">trymore.k@vulcatechnologies.com</a><button class="cp" data-c="trymore.k@vulcatechnologies.com">Copy</button></dd></div>
+<dl><div><dt>Email</dt><dd><a href="mailto:trymore.kunjenjema@aubmed.ac.cy">trymore.kunjenjema@aubmed.ac.cy</a></dd></div>
+<div><dt>Email for Vulca Technologies</dt><dd><a href="mailto:trymore.k@vulcatechnologies.com">trymore.k@vulcatechnologies.com</a></dd></div>
 <div><dt>WhatsApp</dt><dd><a class="ic" href="https://wa.me/35794113267" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>+357 94 113 267</a></dd></div>
 <div><dt>LinkedIn</dt><dd><a class="ic" href="https://www.linkedin.com/in/trymorekunjenjema/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>linkedin.com/in/trymorekunjenjema</a></dd></div></dl></div></section>
 </main><footer><div class="w">Trymore Kunjenjema, Paphos, Cyprus</div></footer>
@@ -278,8 +277,7 @@ $('aw').innerHTML=row([
 $('sw').innerHTML=['SolidWorks|Advanced','Tecnomatix|Advanced','EasyEDA|Advanced','Microsoft Office|Advanced','Ansys|Proficient','Abaqus|Proficient','MATLAB/Simulink|Proficient','AutoCAD|Proficient','Revit|Proficient','SAP2000|Proficient','KiCad|Proficient','Proteus|Proficient'].map(x=>x.split('|')).map(([a,b])=>`<li>${a} <span>${b}</span></li>`).join('');
 const set=s=>{$('eng').dataset.s=s;for(const k of['steady','loss'])$('b-'+k).setAttribute('aria-pressed',k==s);$('cap').textContent=(s=='loss'?'900 seconds after coolant loss, at full load.':'Steady running at full load, with coolant.')+' My Ansys model.'};
 $('b-steady').onclick=()=>set('steady');$('b-loss').onclick=()=>set('loss');
-document.addEventListener('click',e=>{const z=e.target.closest('button.z'),c=e.target.closest('.cp');
-if(z){const i=z.querySelector('img');$('dimg').src=i.src;$('dimg').alt=i.alt;$('dlg').showModal()}
-if(c)navigator.clipboard?.writeText(c.dataset.c).then(()=>{c.textContent='Copied';setTimeout(()=>c.textContent='Copy',1600)},()=>{c.textContent='Select the address to copy'})});
+document.addEventListener('click',e=>{const z=e.target.closest('button.z');
+if(z){const i=z.querySelector('img');$('dimg').src=i.src;$('dimg').alt=i.alt;$('dlg').showModal()}});
 $('dx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
 }</script></body></html>
